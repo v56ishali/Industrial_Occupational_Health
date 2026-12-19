@@ -1,0 +1,21 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Node / React UI build & dependencies
+Stress_ui/node_modules/
+Stress_ui/dist/
+
+# Large image datasets (keep code & Stress-Level CSV only)
+Dataset/
+Updated_dataset/
+
+# Generated runtime artifacts & local outputs
+debug_telemetry.csv
+Clinical_Stress_Report.pdf
+temp_*.png
+*.log
